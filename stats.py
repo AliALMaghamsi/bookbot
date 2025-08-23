@@ -13,8 +13,6 @@ def char_apperance(text:str):
             char_counter[char]=1
     return char_counter
 
-def sort_on(items):
-    return items["nums"]
 
 
 def char_count(chars:dict):
@@ -24,7 +22,7 @@ def char_count(chars:dict):
             continue
         sorted_list.append({"char":char,"nums":count})
     
-    sorted_list.sort(reverse=True,key=sort_on)
+    sorted_list.sort(reverse=True,key=lambda items:items["nums"])
     
     return sorted_list
         
